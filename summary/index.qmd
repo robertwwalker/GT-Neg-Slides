@@ -1,0 +1,440 @@
+---
+title: "The Art of Strategy with a Guide to Negotiation"
+subtitle: "A Game Theorist's Guide to Success in Business and Life"
+author: "RWW"
+format:
+  revealjs:
+         theme: [custom.scss]
+         scrollable: true
+         logo: AGSMlogo.jpeg
+         footer: "GSM 6270-SP26"
+         multiplex:
+           url: 'https://multiplex-5adl.onrender.com'
+  
+           secret: "7af99b9bf4796dd3e5d8f2ee555098f4"
+           id: "f3ecaf1fa854e20ca0b3e624bf2ee1210f73a24f392ca39e40484a800d4488c1"
+         html-math-method: katex
+         incremental: true
+         slide-number: c/t
+         transition: zoom
+         preview-links: true
+         lightbox: true
+---
+
+# The Art of Strategy {background-color="#0d1b2a"}
+
+**A Game Theorist's Guide to Success in Business & Life**
+
+*Avinash K. Dixit · Barry J. Nalebuff*
+
+> "Strategic thinking is the art of outdoing an adversary, knowing that the adversary is trying to do the same to you — *and* finding ways to cooperate even when others are motivated by self-interest."
+
+---
+
+## The Book at a Glance
+
+:::: {.two-col}
+::: {}
+**Three Parts**
+
+- **Part I** — Core tools: sequential, simultaneous, and equilibrium games
+- **Part II** — Advanced moves: randomness, commitments, and credibility
+- **Part III** — Applied arenas: information, auctions, bargaining, voting, incentives
+:::
+::: {}
+**Central Premise**
+
+Game theory reveals the hidden logic in everyday decisions. By learning a handful of principles, anyone can become a better strategist — in business, politics, sports, and life.
+
+*14 chapters · real-world stories · Nobel-winning ideas in plain English*
+:::
+::::
+
+---
+
+## Master Rules of Strategy {background-color="#0d1b2a"}
+
+### The Core Analytical Rules *(Part I)*
+
+::: {.rule-box}
+**Rule 1** — *Look forward and reason backward.* In sequential games, anticipate your rival's future responses before choosing your current move.
+:::
+
+::: {.rule-box}
+**Rule 2** — *If you have a dominant strategy, use it.* If your rival has one, count on them using it too.
+:::
+
+::: {.rule-box}
+**Rule 3** — *Eliminate dominated strategies* from consideration, iteratively. If a unique solution emerges, you have found the rational outcome.
+:::
+
+::: {.rule-box}
+**Rule 4** — *Look for a Nash equilibrium* — a pair of strategies where each player's choice is the best response to the other's. If none exists in pure strategies, mix.
+:::
+
+---
+
+### Rules for Mixed Strategies & Strategic Moves
+
+::: {.rule-box}
+**Rule 5** — *Mix strategies* when no pure-strategy equilibrium exists. Make your opponent indifferent between their choices; keep them guessing.
+:::
+
+::: {.rule-box}
+**Rule 6** — *Commitments must be unconditional, visible, and irreversible* to be strategically effective. Empty threats don't work.
+:::
+
+::: {.rule-box}
+**Rule 7** — *Threats and promises* are strategic moves: a threat imposes a bad outcome if the rival acts against you; a promise offers a reward if they comply. Both require credibility to function.
+:::
+
+---
+
+### The Eight Rules of Credibility 
+
+::: {.rule-box}
+**C-1** Write contracts to back up your resolve.
+:::
+::: {.rule-box}
+**C-2** Establish and use a reputation.
+:::
+::: {.rule-box}
+**C-3** Cut off communication — removing the option to negotiate forces commitment.
+:::
+::: {.rule-box}
+**C-4** Burn bridges behind you — make retreat impossible.
+:::
+::: {.rule-box}
+**C-5** Leave the outcome beyond your control, or even to chance (the "doomsday device" principle).
+:::
+::: {.rule-box}
+**C-6** Move in small steps — incremental commitments are harder to break.
+:::
+::: {.rule-box}
+**C-7** Develop credibility through teamwork.
+:::
+::: {.rule-box}
+**C-8** Employ mandated agents who are contractually bound to act on your behalf.
+:::
+
+---
+
+### Rules for Information, Cooperation & Incentives
+
+::: {.rule-box}
+**Rule 8** — *Signals must be costly to be credible.* Cheap talk is ignored; only signals that the uninformed type cannot profitably mimic convey real information.
+:::
+
+::: {.rule-box}
+**Rule 9** — *Escape the Prisoners' Dilemma* through repetition, reputation, communication, or changing the payoffs so cooperation becomes individually rational.
+:::
+
+::: {.rule-box}
+**Rule 10** — *In auctions, bid your true value* in second-price (Vickrey) auctions. In first-price auctions, shade your bid downward to avoid the winner's curse.
+:::
+
+::: {.rule-box}
+**Rule 11** — *In bargaining, patience is power.* The side that is less desperate to settle captures more of the surplus. Credible outside options raise your share.
+:::
+
+::: {.rule-box}
+**Rule 12** — *Incentive schemes must balance* risk vs. effort: high-powered incentives extract effort but impose risk on the agent; low-powered incentives do the reverse.
+:::
+
+---
+
+## How Should People Behave in Society?
+
+- **Strategic interdependence** is everywhere: when the outcome of your choice depends on the choices of others, you are in a game.
+- Game theory is the science of strategy — roughly 70 years old, it has yielded two Nobel Prizes and transformed economics, biology, political science, and business.
+- The book's central goal: translate abstract theory into *practical principles* applicable to business competition, negotiation, politics, and everyday social situations.
+- Key insight: *rational self-interest* does not automatically produce good outcomes for everyone — but understanding the game structure can help you navigate and even improve those outcomes.
+
+---
+
+## Introduction — The Scope of the Book
+
+- The authors expanded their earlier *Thinking Strategically* (1991) to incorporate **cooperation alongside competition** and insights from **behavioral game theory**.
+- Three key arenas: **competition** (how to outperform rivals), **cooperation** (how to create and share value), and **commitment** (how to make your strategy believable).
+- Readers don't need mathematics; they need *strategic intuition*, which is precisely what the book trains.
+
+---
+
+# The Core Toolkit 
+
+*Sequential games · Simultaneous games · Equilibrium*
+
+---
+
+
+## Chapter 2 — Games Solvable by Backward Reasoning
+
+- **Sequential games** are best analyzed with a *game tree*: map out all possible moves and responses, then solve from the last move backward to the first (Rule 1).
+- Classic illustration: Charlie Brown and Lucy's football. Charlie should *refuse to play* because backward reasoning reveals Lucy will always pull away the ball — the game tree makes the inevitable outcome clear before a single move is made.
+- Backward induction works for finite games with a known endpoint; the key discipline is to *not* be swayed by what seems reasonable in early moves — always anchor your thinking in the final payoffs.
+- Applications: wage negotiation with a deadline, chess endgames, legislative voting sequences, and corporate takeover battles all yield to this approach.
+
+---
+
+## Chapter 2 — The Power of Rollback
+
+- **Rollback equilibrium**: the strategy profile that survives backward induction — it describes what rational players will actually do at every node of the game tree.
+- Important nuance: commitments can *improve* your position by limiting your future choices. If you credibly remove the option to back down, rivals must recalculate their own best response (previews Ch. 6–7).
+- Example: the Ultimatum Game. A proposer splits a dollar; the responder accepts or rejects. Backward induction predicts the proposer keeps almost everything — yet experiments show people reject "unfair" offers, a behavioral deviation the book addresses later.
+- Lesson: backward reasoning is a *baseline* for rational play, but real-world deviations from it are informative and must be accounted for in applied strategy.
+
+---
+
+## Chapter 3 — Prisoners' Dilemmas and How to Resolve Them
+
+- The **Prisoners' Dilemma** is the central parable of game theory: individually rational choices lead collectively to a bad outcome. Each player has a *dominant strategy* to defect, yet mutual defection leaves both worse off than mutual cooperation.
+- Appears everywhere: price wars between retailers, advertising spending races, arms races, over-fishing the commons, doping in sports, and excessive hours in law firms.
+- The dilemma is so powerful because it survives even when players can communicate — *talk is cheap* if actions remain uncoordinated and incentives unchanged.
+- Four broad remedies are introduced: **repetition** (future shadow lengthens; cooperation can be sustained by a "tit-for-tat" trigger), **reputation**, **contracts** (change the payoffs), and **communication with enforcement**.
+
+---
+
+## Chapter 3 — Escaping the Dilemma
+
+- **Tit-for-tat** strategy: cooperate on the first move, then mirror your opponent's last move. Axelrod's tournaments showed it is robust, simple, and forgiving.
+- Repeated games create a "shadow of the future" — if the game goes on long enough and players are patient, cooperation becomes self-enforcing even without external enforcement.
+- Key condition: the game must be *indefinitely* repeated (or players must be uncertain about when it ends). In a known finite game, backward induction unravels cooperation back to the first move (the "end-game problem").
+- Practical toolkit: change payoff structure via contracts, use monitoring to detect defection, build industry norms, and leverage intermediaries or regulators as commitment devices.
+
+---
+
+## Chapter 4 — A Beautiful Equilibrium
+
+- Introduces the **Nash Equilibrium**: a combination of strategies such that no player wants to unilaterally deviate — each player's strategy is a best response to the others'.
+- Named for John Nash (Nobel 1994), it is the dominant solution concept for simultaneous-move games. It does *not* require players to cooperate; it only requires mutual consistency of expectations.
+- Key distinction from the Prisoners' Dilemma: Nash equilibria can be *mutually beneficial* (coordination games) or *mutually harmful* (dilemma games). The structure of payoffs determines which.
+- **Coordination game** example (stag hunt): Fred and Barney must independently choose hunting grounds. Two Nash equilibria exist — one good, one bad. Which gets selected depends on shared expectations, history, and focal points.
+
+---
+
+## Chapter 4 — Multiple Equilibria and Focal Points
+
+- When **multiple Nash equilibria** exist, *Schelling's focal point* principle helps: players gravitate toward the salient, culturally prominent, or symmetry-respecting option even without communication.
+- Applications: driving on the right side of the road, industry standards, currency conventions, and social norms are all self-enforcing Nash equilibria chosen by focal-point logic.
+- **Mixed-strategy equilibrium**: when no pure-strategy equilibrium exists, players randomize. The probabilities are calibrated so that each player's opponent is *exactly indifferent* between their options — a subtle but powerful result.
+- Part I summary rules: Rule 1 (backward induction), Rule 2 (dominant strategies), Rule 3 (eliminate dominated strategies), Rule 4 (Nash equilibrium) — all four together form the analyst's complete toolkit for any game.
+
+---
+
+# Part II — Strategic Moves 
+
+*Randomness · Commitment · Credibility*
+
+---
+
+## Chapter 5 — Choice and Chance
+
+- When games have **no pure-strategy Nash equilibrium**, the solution involves *mixed strategies* — deliberate randomization designed to keep rivals uncertain.
+- Opening example: *The Princess Bride*'s battle of wits. Vizzini's logical circle ("if he thinks I think he thinks…") illustrates why deterministic reasoning breaks down — the only escape is to randomize unpredictably.
+- Real-world mixed strategies: penalty kicks in soccer, tennis serves, poker bluffing, military feints, and market entry decisions. The math is the same in all cases.
+- **The key principle**: in equilibrium, your mixing probabilities make your opponent *indifferent* between their options. This pins down the equilibrium mix and the equilibrium payoffs for both sides.
+
+---
+
+## Chapter 5 — When to Mix and How
+
+- Mixing is not the same as random or careless behavior — it is *disciplined randomness* with calculated probabilities derived from your opponent's payoffs, not your own.
+- Counter-intuitive result: to make your opponent indifferent, you must adjust your mix based on *their* payoffs. Improving your own performance in one action can paradoxically shift you toward mixing more in that action.
+- Example: a soccer goalkeeper diving left vs. right against kickers who favor one side. The equilibrium mixing frequencies depend on each player's success rates, not preferences.
+- Practical lesson: be genuinely unpredictable in zero-sum games; maintain a reputation for mixed play rather than a detectable pattern that rivals can exploit.
+
+---
+
+## Chapter 6 — Strategic Moves
+
+- A **strategic move** is an action taken *before* the main game that changes the game to your advantage — by altering what moves are available, what payoffs result, or what information is held.
+- Three types: **commitments** (unconditional moves that bind your future self), **threats** (conditional commitments to impose costs if the rival acts against you), and **promises** (conditional commitments to reward if the rival acts in your favor).
+- For a strategic move to work it must be: *visible* (the rival must know about it), *understandable*, and *credible* (the rival must believe you will carry it out).
+- Example: New Year's resolutions fail because the commitment is not binding — no enforcement mechanism exists. Strategic commitments need structural change, not just willpower.
+
+---
+
+## Chapter 6 — Compellence vs. Deterrence
+
+- **Deterrence**: threatens punishment to *stop* a rival from acting (e.g., nuclear MAD, anti-trust enforcement, non-compete clauses). You want the rival to do nothing.
+- **Compellence**: threatens punishment to *force* a rival to act (e.g., sanctions demanding policy change, ultimatums in negotiation). You want the rival to do something.
+- Compellence is harder: the rival must be given a clear way to comply, a deadline, and assurance that compliance ends the threat. Without these, compellence threats lack credibility.
+- First-mover advantage exists in commitment games: by moving first and visibly constraining yourself, you force rivals to respond to your new position rather than the original game.
+
+---
+
+## Chapter 7 — Making Strategies Credible
+
+- **Credibility problem**: threats and promises are only strategic tools if rivals believe you will actually carry them out. Often, follow-through is costly once the moment arrives — so rational rivals may call your bluff.
+- Opening paradox: even God's threat to Adam and Eve ("you will surely die") lacked credibility — the punishment was too costly to impose after the fact. Banishment was the credible revised outcome.
+- **Eight devices for credibility** (C-1 through C-8): contracts, reputation, cutting communication, burning bridges, delegating control to chance, small steps, teamwork, mandated agents.
+- The unifying logic: all eight devices work by making it *more costly to back down than to follow through* — they change the incentive structure so that the commitment becomes self-enforcing.
+
+---
+
+## Chapter 7 — Credibility in Practice
+
+- **Reputation** is the most flexible device — it works across repeated interactions without formal contracts, but it is built slowly and destroyed quickly.
+- **Burning bridges** (Cortés scuttling his ships) removes the option to retreat and thus makes the commitment to advance completely credible to both allies and enemies.
+- **Mandated agents**: a negotiator who is instructed by their principal to accept nothing below a stated threshold cannot give in, even if they personally want to — the principal is the commitment mechanism.
+- **Doomsday devices** (delegating outcome to chance or automation) create credibility precisely because human discretion is removed — a counterintuitive but powerful strategic tool.
+
+---
+
+# Part III — Applied Arenas 
+
+*Information · Auctions · Bargaining · Voting · Incentives*
+
+---
+
+## Chapter 8 — Interpreting and Manipulating Information
+
+- In many games, players have **asymmetric information** — one side knows something the other doesn't. This fundamentally changes the strategic calculus.
+- Two key mechanisms: **signaling** (the informed party acts to reveal their type) and **screening** (the uninformed party designs a menu of options to sort types).
+- **Signaling requires cost**: a signal is credible only if it is too costly for a low-type player to mimic. Examples — education as a signal of ability (Spence), peacock tails as signals of genetic fitness, tattoos, warranties, and voluntary disclosures.
+- Opening story: Sue demands a tattoo from her boyfriend as a costly signal of commitment. He refuses; she leaves. The tattoo would have been proof precisely *because* it was costly to an uncommitted partner.
+
+---
+
+## Chapter 8 — Screening and Strategic Disclosure
+
+- **Screening**: insurance companies offer menus of premium-deductible combinations to separate high-risk from low-risk customers; employers offer self-selection contracts; airlines use business vs. economy class to price-discriminate.
+- **Unraveling principle**: in markets where sellers know quality and buyers don't, good-quality sellers have an incentive to disclose, which unravels the market for low-quality sellers — eventually, all types disclose (or the market collapses).
+- **Strategic information withholding**: sometimes silence is strategic — but rivals will infer the worst from non-disclosure, so silence is not truly neutral. This creates pressure toward full disclosure.
+- Lesson: information is a strategic asset. Decide not just *what* to say but *how* and *to whom* — and always reason about what your communication (or silence) reveals.
+
+---
+
+## Chapter 9 — Cooperation and Coordination
+
+- Large-scale collective action problems extend the Prisoners' Dilemma to *many* players — overfishing, pollution, public goods provision, and competitive advertising races all suffer from the same structural failure.
+- The **assurance game** (stag hunt): cooperation is individually rational *if* you believe enough others will cooperate. The challenge is coordinating on the good equilibrium rather than the safe but suboptimal one.
+- **Focal points, communication, and leadership** are the tools of coordination: standards bodies, trade associations, regulatory agencies, and cultural norms all serve as equilibrium-selection devices.
+- Ivy League colleges solved their football arms race by collectively limiting spring practice — a classic example of using institutional design to escape a multi-player dilemma.
+
+---
+
+## Chapter 9 — Sustaining Cooperation at Scale
+
+- **Reciprocity networks**: in large anonymous markets, reputation systems (eBay ratings, credit scores, legal contracts) create the "shadow of the future" needed for self-enforcing cooperation.
+- **Tipping and network effects**: some coordination games have a tipping point — once adoption crosses a threshold, the network effect locks in one equilibrium. First-mover advantage is decisive.
+- Key tension: *competition vs. co-opetition*. Firms can simultaneously compete on price while cooperating on industry standards, safety regulations, or lobbying. Knowing which part of the game to cooperate in is itself a strategic skill.
+- Design lesson: if you want cooperation, *change the game* — alter payoffs via contracts, improve monitoring to detect defection, and reduce the discount rate (increase how much players value future cooperation).
+
+---
+
+## Chapter 10 — Auctions, Bidding, and Contests
+
+- **Auction theory** is one of game theory's greatest practical successes — used for spectrum licenses, Treasury bonds, online advertising (Google/Yahoo!), procurement, and art sales.
+- Four classic formats: **English** (ascending price), **Dutch** (descending price), **first-price sealed bid**, and **second-price sealed bid** (Vickrey). The Revenue Equivalence Theorem says all four yield the same expected revenue under ideal conditions.
+- **Dominant strategy in Vickrey auctions**: bid your true value. The second-price rule makes honest bidding optimal — you win if and only if your value exceeds all rivals', and you pay only what the next highest bidder was willing to pay.
+- **Winner's curse**: in common-value auctions (oil leases, company acquisitions), the winning bidder is likely to have the most optimistic estimate — which is likely to be too high. Rational bidders shade down accordingly.
+
+---
+
+## Chapter 10 — Bidding Strategy in Practice
+
+- In **first-price auctions**, bid *below* your true value — shade downward proportional to the number of competitors and the uncertainty about their valuations.
+- **Procurement auctions** (buying, not selling) flip the logic: the government or buyer wants the lowest bid; sellers shade *upward* to balance winning probability against profit margin.
+- **Sniping on eBay**: bidding late in ascending auctions prevents rival learning and is rational when others might revise bids upward in response to your interest — a strategic adaptation to the auction format.
+- Contest design (prizes for innovation, employee performance) mirrors auction logic: the prize structure, number of competitors, and rules all affect how much effort participants supply — designers should calibrate these carefully.
+
+---
+
+## Chapter 11 — Bargaining
+
+- **Bargaining** creates a surplus to be divided; the strategic question is who captures how much. The answer depends on patience, outside options, and the ability to make credible commitments.
+- **Ultimatum game baseline** (from Ch. 2): with one offer and take-it-or-leave-it rules, the proposer captures almost everything. In practice, fairness norms push outcomes toward 50–50.
+- **Alternating-offer bargaining** (Rubinstein, 1982): with alternating proposals and discounting (each day of delay costs both sides), backward induction yields a unique equilibrium in which agreement is reached immediately, with shares determined by relative patience.
+- Implication: the *least* impatient party (lowest discount rate) captures a larger share. Knowing your rival's cost of delay is as valuable as knowing their reservation price.
+
+---
+
+## Chapter 11 — Bargaining Tactics
+
+- **Outside options (BATNA)**: the better your walk-away alternative, the stronger your position. Improving your BATNA before negotiations begin is often more effective than in-table tactics.
+- **Anchoring**: the first offer sets a psychological reference point. Research shows it shifts final outcomes even when both parties know anchoring is a bias.
+- **Bundling and linkage**: combining multiple issues into one negotiation package enables trades across dimensions, expanding the surplus and improving outcomes for both sides — often the path out of deadlock.
+- **Threats of breakdown**: strikes, litigation, and public campaigns are costly signals that a party is willing to forgo agreement rather than accept bad terms — they shift the other side's beliefs about the true reservation price.
+
+---
+
+## Chapter 12 — Voting
+
+- Voting is a strategic game: voters may benefit from misrepresenting their true preferences — **strategic (sophisticated) voting** vs. **sincere voting**.
+- **Majority rule** works cleanly with two candidates but produces instability and paradoxes with three or more. Arrow's Impossibility Theorem: no voting rule satisfies all of fairness, consistency, and non-manipulation simultaneously.
+- **Condorcet winner**: a candidate who beats every other in pairwise comparisons — majority rule should elect this person, but in practice agenda-setting power can bury a Condorcet winner.
+- 2000 U.S. election: Nader's presence gave the election to Bush over Gore — a textbook case of the **spoiler effect** in plurality voting.
+
+---
+
+## Chapter 12 — Voting Mechanisms and Their Failures
+
+- **Agenda manipulation**: in sequential voting, the order in which alternatives are voted on can determine the outcome even if preferences are fixed. Knowing this, strategic legislators control agendas.
+- **Approval voting**: vote for all candidates you find acceptable; the most broadly approved wins. Reduces the spoiler effect and strategic misrepresentation compared to plurality rule.
+- **The median voter theorem**: in a single-dimensional policy space with single-peaked preferences, the median voter's preferred position is the Condorcet winner — explaining why parties converge toward the center.
+- Key lesson: voting systems are not neutral aggregators of preferences — the rules themselves determine who wins. Understanding strategic voting is essential for both designing and participating in democratic institutions.
+
+---
+
+## Chapter 13 — Incentives
+
+- **Principal-agent problems**: when one party (agent) acts on behalf of another (principal) but interests diverge and actions are unobservable, incentive design becomes a strategic challenge.
+- Classic failure: Soviet-era quotas rewarded quantity, not quality — producing shoddily made goods in excess. The lesson: you get exactly what you measure and reward, nothing more.
+- **Moral hazard**: once insured or contracted, agents reduce their effort or care. Insurance companies, employers, and lenders all face this problem and must design contracts to manage it.
+- **Adverse selection**: when the market can't observe quality, bad types crowd out good ones. Labor markets, insurance, and credit markets all exhibit this dynamic (Akerlof's "market for lemons").
+
+---
+
+## Chapter 13 — Designing Smart Incentives
+
+- **High-powered incentives** (piece rates, stock options, profit sharing) elicit effort but impose *risk* on risk-averse agents — they must be compensated for that risk, raising costs for the principal.
+- **Low-powered incentives** (fixed salaries, tenure) reduce risk but reduce effort — the tradeoff is fundamental and cannot be eliminated, only managed.
+- **Tournaments** (rank-order compensation) can motivate high effort without requiring precise measurement of absolute output — just relative rank — but they can also encourage sabotage.
+- Optimal design principles: tie pay to *outcomes the agent can influence*, calibrate incentive strength to risk tolerance and measurement quality, and align the time horizon of rewards to the time horizon of the desired behavior.
+
+---
+
+## Chapter 14 — Case Studies
+
+- Fourteen applied puzzles that synthesize tools from across the book, including: the two-envelope paradox, the Monty Hall problem, competitive balance in sports leagues, spectrum auctions, and hostage negotiation.
+- **Two-envelope paradox**: if both players reason that switching envelopes improves their expected payoff, both switch — yet no money is created. The flaw: willingness to switch is itself *informative* about the other party's information, breaking the reasoning chain.
+- **Jury voting and sequential decisions**: strategic jurors anticipate others' votes and may rationally vote against their own beliefs to influence the outcome — a powerful illustration of how institutional rules shape individual rational behavior.
+- **Sea Shells corporation vote**: a structured 3-scenario corporate governance case shows how voting rules (unanimity vs. qualified majority vs. simple majority) interact with strategic behavior to produce dramatically different outcomes.
+
+---
+
+## Chapter 14 — Synthesis: Game Theory in Practice
+
+- The case studies reveal a recurring meta-lesson: **the rules of the game matter enormously**. Changing the format of an auction, the voting procedure, the contract structure, or the sequence of moves can flip the outcome.
+- **Information is pivotal**: in almost every case study, who knows what determines the strategic equilibrium more than any raw measure of power or resources.
+- **Backward induction remains king**: even in the most complex cases, the path to clarity is to identify the endpoint, determine what rational agents will do there, and work backward through all decision nodes.
+- Final message: the tools of game theory are not a guarantee of winning — they are a guarantee of *thinking clearly*, which is the best foundation for strategic success in any domain of life.
+
+---
+
+## Key Takeaways 
+
+:::: {.two-col}
+::: {}
+**The Analyst's Toolkit**
+
+- Sequential games → Backward induction
+- Simultaneous games → Nash equilibrium
+- Mixed strategies → Calibrated randomness
+- Commitment → Visible + credible + irreversible
+- Signaling → Costly signals only
+:::
+::: {}
+**The Strategist's Mindset**
+
+- Put yourself in the other player's shoes
+- Change the game when you can't win the current one
+- Cooperation and competition are not opposites
+- Rules shape outcomes as much as players do
+- Patience is a strategic asset
+:::
+::::
+
+> *"The situations you face will be so diverse that you will succeed better by knowing some general principles and adapting them to the strategic games you are playing."*
+> — Dixit & Nalebuff
