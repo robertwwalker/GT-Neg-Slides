@@ -26,3 +26,5 @@ $presentation-font-size-root: 32px;
 .reveal a {
   line-height: 1.3em;
 }
+
+.reveal .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; }

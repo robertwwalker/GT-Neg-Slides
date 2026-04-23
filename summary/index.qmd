@@ -423,7 +423,7 @@ Game theory reveals the hidden logic in everyday decisions. By learning a handfu
 - Simultaneous games → Nash equilibrium
 - Mixed strategies → Calibrated randomness
 - Commitment → Visible + credible + irreversible
-- Signaling → Costly signals only
+- Signaling → Costly signals only unless different types want to reveal their information.
 :::
 ::: {}
 **The Strategist's Mindset**
@@ -438,3 +438,10 @@ Game theory reveals the hidden logic in everyday decisions. By learning a handfu
 
 > *"The situations you face will be so diverse that you will succeed better by knowing some general principles and adapting them to the strategic games you are playing."*
 > — Dixit & Nalebuff
+
+# You are Always in a Game with Your Future Self
+
+# Your Final Deliberation and Discussion in Two Parts
+
+1. How does Marcus insure his downside risk from either walking away or Chloe leaving?  **All of the details are on the website/Canvas**
+2. What is your path of play in the short to medium term to best prepare your future self for the realization of your goals?
